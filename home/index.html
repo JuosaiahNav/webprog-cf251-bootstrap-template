@@ -1,81 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Bare - Start Bootstrap Template</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body>
-        <!-- Responsive navbar-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container">
-                <a class="navbar-brand" href="#">Start Bootstrap</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
-                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><hr class="dropdown-divider" /></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+<head>
+  <link rel="stylesheet" href="css/rwd.css?version=0.1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juosaiah Navida | Personal Profile</title>
+</head>
+<body>
 
-        <!-- Page content-->
-        <div class="container">
-            <div class="text-center mt-5">
-                <h1>A Bootstrap 5 Starter Template</h1>
-                <p class="lead">A complete project boilerplate built with Bootstrap</p>
-                <p>Bootstrap v5.2.3</p>
-            </div>
-        </div>
+<div class="grid-container">
 
-        <!-- Rows 1-4 -->
-        <div class="container mt-4">
+  <div class="header">
+    <h1>Personal Profile Web Page of Juosaiah Navida</h1>
+  </div>
 
-            <div class="row border p-3 mb-3">
-                <div class="col">
-                    Row 1
-                </div>
-            </div>
+  <div class="menu">
+    <ul>
+      <li>About Me</li>
+      <li>Education &amp; Achievements</li>
+      <li>IT Experience</li>
+      <li>Hobbies &amp; Interests</li>
+      <li>Goals In Life</li>
+      <li>Picture Gallery</li>
+    </ul>
+  </div>
 
-            <div class="row border p-3 mb-3">
-                <div class="col">
-                    Row 2
-                </div>
-            </div>
+  <div class="content">
+    <h1>About Me</h1>
+    <p>I am a second-year Computer Science student residing in Makati City, Metro Manila, specializing in Cybersecurity and Forensics with an elective track in Cloud Computing and Virtualization.</p>
 
-            <div class="row border p-3 mb-3">
-                <div class="col">
-                    Row 3
-                </div>
-            </div>
+    <h2>Education / Achievements</h2>
+    <ul>
+      <li><strong>Course:</strong> BS Computer Science — Specialization in Cybersecurity &amp; Forensics, Asia Pacific College (2025–Present)</li>
+      <li><strong>Elective Track:</strong> Cloud Computing &amp; Virtualization</li>
+      <li><strong>Achievements:</strong> Completed "Hackproof: Securing the Future" cybersecurity workshop (2025); multiple school intramural badminton medals</li>
+    </ul>
 
-            <div class="row border p-3 mb-3">
-                <div class="col">
-                    Row 4
-                </div>
-            </div>
+    <h2>IT Experience</h2>
+    <ul>
+      <li><strong>Java Swing Application Developer (2026):</strong> Built an Expiration Date Tracker and Food Donation Inventory Management System aligned with UN SDG 2</li>
+      <li><strong>Web Development &amp; Cloud Bootcamp (2026):</strong> Developed responsive web pages (HTML5, CSS Grid/Flexbox, GitHub Pages) and deployed WordPress instances on AWS</li>
+      <li><strong>Systems &amp; Virtualization Labs:</strong> Hands-on coursework with Python, Java, C, MySQL Workbench, Cisco Packet Tracer, and Ubuntu/Kali Linux VMs</li>
+    </ul>
 
-        </div>
+    <h2>Hobbies &amp; Interests</h2>
+    <ul>
+      <li>Distance running (8 km daily training target &amp; half-marathon finisher) and daily bodyweight calisthenics</li>
+      <li>Recreational badminton, acoustic guitar, and freshwater lure fishing</li>
+      <li>World &amp; Philippine history and horology</li>
+    </ul>
 
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+    <h2>Goals In Life / Dream</h2>
+    <ul>
+      <li>To build secure, resilient systems in cybersecurity and cloud infrastructure</li>
+      <li>To serve and lead with discipline while excelling in both physical conditioning and technology</li>
+    </ul>
+
+    <h2>Picture Gallery</h2>
+    <img src="PMMA 2X2.png" alt="Juosaiah Navida ID Picture" width="250" height="250">
+
+    <!-- Interactive HTML DOM Section -->
+    <div id="dom-controls" style="margin-top: 20px; padding: 14px; border: 1px solid #ccc; border-radius: 6px; background-color: #f9f9f9;">
+      <h2 style="margin-top: 0;">Interactive Profile DOM Controls</h2>
+      <p id="dom-message">Click a button to dynamically update this message and highlight your focus.</p>
+      <button type="button" id="btn-highlight">Highlight Focus</button>
+      <button type="button" id="btn-toggle-theme">Toggle Card Contrast</button>
+      <button type="button" id="btn-reset">Reset</button>
+    </div>
+  </div>  
+
+  <div class="facts">
+    <h2>Quick Facts:</h2>
+    <ul>
+      <li><strong>School:</strong> Asia Pacific College</li>
+      <li><strong>Program:</strong> BSCS — Cybersecurity &amp; Forensics</li>
+      <li><strong>Elective:</strong> Cloud Computing &amp; Virtualization</li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/JuosaiahNav" target="_blank">github.com/JuosaiahNav</a></li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    <p>Resize the browser window to see the responsive effect. &copy; 2026 Juosaiah Navida.</p>
+  </div>
+  
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const boxEl = document.getElementById("dom-controls");
+    const msgEl = document.getElementById("dom-message");
+    const highlightBtn = document.getElementById("btn-highlight");
+    const themeBtn = document.getElementById("btn-toggle-theme");
+    const resetBtn = document.getElementById("btn-reset");
+
+    if (!boxEl || !msgEl || !highlightBtn || !themeBtn || !resetBtn) return;
+
+    highlightBtn.addEventListener("click", function () {
+      msgEl.textContent = "Focus Highlighted: BSCS Cybersecurity & Forensics with Cloud Computing & Virtualization.";
+      msgEl.style.fontWeight = "bold";
+      msgEl.style.color = "#0b5394";
+    });
+
+    themeBtn.addEventListener("click", function () {
+      const isDark = boxEl.dataset.contrast === "dark";
+      if (isDark) {
+        boxEl.style.backgroundColor = "#f9f9f9";
+        boxEl.style.color = "#000000";
+        boxEl.dataset.contrast = "light";
+      } else {
+        boxEl.style.backgroundColor = "#1e242b";
+        boxEl.style.color = "#ffffff";
+        boxEl.dataset.contrast = "dark";
+      }
+    });
+
+    resetBtn.addEventListener("click", function () {
+      msgEl.textContent = "Click a button to dynamically update this message and highlight your focus.";
+      msgEl.style.fontWeight = "normal";
+      msgEl.style.color = "";
+      boxEl.style.backgroundColor = "#f9f9f9";
+      boxEl.style.color = "#000000";
+      boxEl.dataset.contrast = "light";
+    });
+  });
+</script>
+
+</body>
 </html>
